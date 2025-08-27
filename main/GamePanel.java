@@ -103,7 +103,7 @@ public class GamePanel extends JPanel implements Runnable {
         // Initial game state
         gameState = titleState;
 
-        System.out.println("GamePanel constructor finished");
+        System.out.println("GamePanel constructor finished"); // Allah
     }
 
     public void setupGame(){ 
